@@ -3,7 +3,7 @@ title: 嘉然今天吃什么
 weight: 20
 description: B站个人主页：https://space.bilibili.com/672328094
 resources:
-  - src: 27.png
+  - src: 泳装.png
     params:
       cover: true
   - src: 三周年团服.png
