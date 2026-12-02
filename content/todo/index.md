@@ -2,7 +2,7 @@
 title: TODO
 weight: 0
 resources:
-  - src: gladys_0.png
+  - src: eileen_2.png
     params:
       cover: true
 ---

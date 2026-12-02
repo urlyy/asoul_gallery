@@ -2,7 +2,7 @@
 title: 其他
 weight: 60
 resources:
-  - src: 一个魂.png
+  - src: 贝极星-透明底.png
     params:
       cover: true
   - src: 平底锅.png
