@@ -6,6 +6,10 @@ notice:
 #lastmod: 2023-07-05
 # title: 持续收集制作中...
 title: 间断更新...
+scene:
+  title: 场景
+  cover: scene.jpg
+  url: https://asoul-scene.pages.dev
 # resources:
 #   - src: martin-martz-wRuhOOaG-Z4-unsplash.jpg
 #     params:

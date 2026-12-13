@@ -1,0 +1,23 @@
+{{ define "main" }}
+  {{ partial "title.html" . }}
+  {{ partial "categories.html" }}
+  {{ partial "featured.html" . }}
+  <section class="galleries">
+    {{ range where .Pages "Params.private" "ne" true }}
+      {{ partial "album-card.html" . }}
+    {{ end }}
+    {{ with .Params.scene }}
+      {{ $cover := resources.Get .cover }}
+      {{ $thumb := $cover.Fit "600x600 webp q88" }}
+      {{ $thumb2x := $cover.Fit "1200x1200 webp q88" }}
+      <a class="card" href="{{ .url }}" target="_blank" rel="noopener" title="{{ .title }}">
+        <figure>
+          <img class="lazyload" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" data-src="{{ $thumb.RelPermalink }}" data-srcset="{{ $thumb.RelPermalink }} 1x, {{ $thumb2x.RelPermalink }} 2x" alt="{{ .title }}" />
+        </figure>
+        <div>
+          <h2>{{ .title }}</h2>
+        </div>
+      </a>
+    {{ end }}
+  </section>
+{{ end }}
