@@ -4,7 +4,8 @@ weight: 10
 date: 2026-02-26
 description: B站个人主页：https://space.bilibili.com/672353429
 resources:
-  - src: 3.png
+  - src: 六周年团服-临时.png
+    title: "基于官宣海报和PV制作，可能与原模型差别较大，周年直播后会重制"
     params:
       cover: true
   - src: 五周年团服.png
