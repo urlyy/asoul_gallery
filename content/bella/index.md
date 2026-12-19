@@ -26,4 +26,6 @@ resources:
     title: "由B站用户(uid:21923073) 布拉尼斯拉夫- 制作"
   - src: 7.png
     title: "BV15v4y1J71R"
+  - src: 毕方-1.png
+    title: "只有手部有点问题"
 ---
