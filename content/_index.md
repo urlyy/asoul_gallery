@@ -4,7 +4,7 @@ update_note: "上一次更新: 2026年12月15日"
 notice:
  - 因为生图模型和人力的不足，可能与原3D模型存在细节差异，请留意检查
  - 如果想让AI视频不忽略贝拉的泪痣，给的参考图需要有头部近照，可以自行补充
- - 欢迎使用[服装图鉴](https://asoul-vision.pages.dev/#gallery)，能定位到出现过的录播，截图更方便
+ - 欢迎使用[服装图鉴](https://asoul-vision.pages.dev/#gallery)，能查看衣服出现过的录播，截图自制更方便
 #lastmod: 2023-07-05
 # title: 持续收集制作中...
 title: 间断更新...
