@@ -10,7 +10,7 @@
     {{ with .Params.Notice }}
       {{ if reflect.IsSlice . }}
         {{ range . }}
-          <p style="color: red;">{{ . | markdownify }}</p>
+          <p style="color: red;">{{ replace (. | markdownify) "<a href=" `<a target="_blank" rel="noopener noreferrer" style="color: #2563eb; color: light-dark(#2563eb, #93c5fd);" href=` | safeHTML }}</p>
         {{ end }}
       {{ else }}
         <p style="color: red;">{{ . | markdownify }}</p>
