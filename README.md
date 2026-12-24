@@ -39,3 +39,16 @@ hugo server
 - 站点主题使用 [Hugo Gallery](https://github.com/nicokaiser/hugo-theme-gallery/)（通过 Hugo Modules 引入）。
 - 部署参考 [Cloudflare Pages 的 Hugo 部署指南](https://developers.cloudflare.com/pages/framework-guides/deploy-a-hugo-site/)。
 - 站点图标参考 [favicon 配置教程](https://ibrights.github.io/post/blog20210527/)与 [RealFaviconGenerator](https://realfavicongenerator.net)。
+
+## 许可与版权
+
+本项目的网站代码采用 [MIT License](./LICENSE) 开源。
+
+本项目收录的图片素材不适用 MIT License。在项目作者有权授权的范围内，图片使用须遵守以下约定：
+
+- 允许免费用于非商业用途，包括转载、修改及二次创作。
+- 无需署名或注明来源。
+- 未经许可，禁止商业使用。
+
+A-SOUL 相关角色形象、服装设计及原始素材的知识产权归各自权利人所有。
+本项目为非官方粉丝作品，与官方无关。上述授权不涉及第三方享有的权利。
