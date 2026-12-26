@@ -3,7 +3,7 @@ title: 乃琳Queen
 weight: 30
 description: B站个人主页：https://space.bilibili.com/672342685
 resources:
-  - src: 黑琳.png
+  - src: 0-马戏团.png
     title: "基于官宣海报和PV制作，可能与原模型差别较大，周年直播后会重制"
     params:
       cover: true
