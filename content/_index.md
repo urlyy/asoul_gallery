@@ -7,7 +7,7 @@ notice:
  - 欢迎使用[服装图鉴](https://asoul-vision.pages.dev/#gallery)，能查看衣服出现过的录播，截图自制更方便
 #lastmod: 2023-07-05
 # title: 持续收集制作中...
-title: 有想要的图可以通过评论/私信push我一下
+title: 有想要的图可以通过B站评论/私信push我一下
 scene:
   title: 场景
   cover: scene.jpg
